@@ -67,4 +67,4 @@ These reports gave IRS executives and program managers daily visibility into wha
 - Cross-source data integration: correlating 7 disparate databases and log sources into actionable daily intelligence
 - Custom schema and pipeline design for historical storage, aggregation, and stakeholder-specific reporting
 - Sustained operational delivery across a decade of infrastructure changes, migrations, and evolving requirements
-- Building intelligence systems where none existed, for audiences who couldn't access or navigate the underlying tools themselves
+- Making complex operational data accessible to stakeholders who had no visibility into the underlying systems
