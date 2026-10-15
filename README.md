@@ -1,6 +1,6 @@
-# IRS MeF Monitoring
+# IRS Modernized e-File Monitoring and Event Management
 
-**Domain:** Enterprise Monitoring · Event Management · Log-Based Intelligence  
+**Domain:** Enterprise Monitoring · Event Management · Log-Based Analytics  
 **Client:** Internal Revenue Service (IRS), subcontracted through CSC/NewGen via Luminara Consulting Inc.  
 **Period:** 2010 – 2015  
 **Type:** Production system documentation. Source code is not posted publicly due to the sensitive nature of government tax filing infrastructure.
@@ -11,7 +11,7 @@
 
 The IRS Modernized e-File (MeF) program processes federal tax returns electronically at national scale. During peak filing season, the availability and performance of the submission processing system is mission critical — failures affect taxpayers directly and carry significant organizational consequences.
 
-Monitoring a system of this complexity requires more than off-the-shelf tools. The data is high-volume, fragmented across dozens of sources, poorly documented in places, and arrives interspersed rather than in clean sequential blocks. Making it actionable requires custom intelligence engineering.
+Monitoring a system of this complexity requires more than off-the-shelf tools. The data is high-volume, fragmented across dozens of sources, poorly documented in places, and arrives interspersed rather than in clean sequential blocks. Making it actionable requires custom monitoring engineering.
 
 ---
 
@@ -31,11 +31,11 @@ Months of dedicated log analysis were required before any monitoring could be wr
 
 ---
 
-## The Intelligence Layer: Custom Event Reporting System
+## The Reporting Layer: Custom Event Reporting System
 
 Beyond real-time monitoring, the IRS program office needed daily intelligence that correlated systems, applications, monitors, and events across the enterprise — information that existed in seven disparate databases and log sources, none of which talked to each other.
 
-A fully automated custom intelligence system was designed and built with its own database and schema, pulling from:
+A fully automated custom reporting system was designed and built with its own database and schema, pulling from:
 
 - 2 IBM Tivoli Enterprise Console servers (event logs)
 - 3 IBM Tivoli Framework servers (task scheduling across 3 environments)
@@ -66,5 +66,7 @@ These reports gave IRS executives and program managers daily visibility into wha
 - Reverse engineering undocumented systems to surface signals not otherwise accessible
 - Cross-source data integration: correlating 7 disparate databases and log sources into actionable daily intelligence
 - Custom schema and pipeline design for historical storage, aggregation, and stakeholder-specific reporting
+- Sustained operational delivery across a decade of infrastructure changes, migrations, and evolving requirements
+- Making complex operational data accessible to stakeholders who had no visibility into the underlying systems
 - Sustained operational delivery across a decade of infrastructure changes, migrations, and evolving requirements
 - Making complex operational data accessible to stakeholders who had no visibility into the underlying systems
